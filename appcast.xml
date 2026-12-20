@@ -1,0 +1,27 @@
+<?xml version="1.0" standalone="yes"?><!-- sparkle-sign-warning:
+IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
+--><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>botion</title>
+        <sparkle:bundleIdentifier>wang.robby.botion</sparkle:bundleIdentifier>
+        <item>
+            <title>1.2.0</title>
+            <pubDate>Sun, 20 Dec 2026 22:59:43 +0800</pubDate>
+            <link>https://app.robby.wang/#botion</link>
+            <sparkle:version>5</sparkle:version>
+            <sparkle:shortVersionString>1.2.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<p><b>botion 1.2.0</b></p>
+<ul>
+<li>Mac 图标与 iPhone、iPad 统一为黑白叠页标志。</li>
+<li>在侧栏切换工作空间，让各个项目的页面、收件箱和废纸篓各自独立。</li>
+<li>可以从 botion 菜单检查更新，在「数据与同步」里设置是否自动检查。安装前会请你确认。</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/robbywang25/robby-releases/releases/download/botion-v1.2.0/botion-1.2.0-macOS.zip" length="3379773" type="application/octet-stream" sparkle:edSignature="5C+2Ca7+d0ew0vBXPQIFgleE3mW1mPQaN34FqZ+PwG76jVG6kitRFAjtk7hfCAhFBEWnOjB34ScgcZDbga3GAA=="></enclosure>
+        </item>
+    </channel>
+</rss><!-- sparkle-signatures:
+edSignature: tkRMXz3Rp9buePOgiGYxr9C1wFAU1BhrrqKD0OKwR2Q/5w4WPR11I5bFLVojZQQZQqqXXm3Qw+kbL3Gmd2AoCA==
+length: 1584
+-->
