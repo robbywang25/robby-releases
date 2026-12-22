@@ -5,20 +5,21 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>botion</title>
         <sparkle:bundleIdentifier>wang.robby.botion</sparkle:bundleIdentifier>
         <item>
-            <title>1.2.1</title>
-            <pubDate>Sun, 20 Dec 2026 23:15:29 +0800</pubDate>
+            <title>1.3.0</title>
+            <pubDate>Tue, 22 Dec 2026 17:03:18 +0800</pubDate>
             <link>https://app.robby.wang/#botion</link>
-            <sparkle:version>6</sparkle:version>
-            <sparkle:shortVersionString>1.2.1</sparkle:shortVersionString>
+            <sparkle:version>7</sparkle:version>
+            <sparkle:shortVersionString>1.3.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<p><b>botion 1.2.1</b></p>
-<ul><li>使用原生分层图标，去掉 macOS 26 上多余的灰色外框，与 iPhone、iPad 的图标对齐。</li>
-<li>切换工作空间后保留尚未上传的编辑，在侧栏显示待上传状态。</li></ul>
+            <description><![CDATA[<p><b>botion 1.3.0</b></p>
+<ul><li>搜索、链接页面和整理上下文时，边输入边出结果，页面再多也不会卡住输入。</li>
+<li>编辑时只更新改过的那一页，页面多、正文长时输入更顺。</li>
+<li>另一台设备也改过工作空间的名称或图标时，会先请你确认，再更新云端。</li></ul>
 ]]></description>
-            <enclosure url="https://github.com/robbywang25/robby-releases/releases/download/botion-v1.2.1/botion-1.2.1-macOS.zip" length="4562985" type="application/octet-stream" sparkle:edSignature="d8XWK7/Lv2iC0HOpGBMONXRblCA7kFb1Ohtho+X5zrqWtBX7Rxa27xEJvJNZNAFegVO1nhBL+ayJXLE9Oly6BA=="></enclosure>
+            <enclosure url="https://github.com/robbywang25/robby-releases/releases/download/botion-v1.3.0/botion-1.3.0-macOS.zip" length="4784912" type="application/octet-stream" sparkle:edSignature="hPzbemdLlyHCKY6A/V1FhO96udOl2gnTnxUhGS0od8d35mMRNuYcZU/3q8WxqsuGIly8Zjk9onqpxCOZWVUCAQ=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: 2uoXpq9xiNzowG6O6J1n0hy3z/OrGl9JCOaJUHkuvGTcIt0HfIsNinbVSQ27O9CEhs6UJn0JYHKLL0CjIpv6CQ==
-length: 1492
+edSignature: OrJT12NkS1HPVtqbHvFxnug2IB4No6UgVWP97Z87CfJpabRn0FXqZt7eV5RE8rru4bCS00FO3MpGIAVF5H/9Dg==
+length: 1594
 -->
