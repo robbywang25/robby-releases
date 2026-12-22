@@ -5,21 +5,24 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>botion</title>
         <sparkle:bundleIdentifier>wang.robby.botion</sparkle:bundleIdentifier>
         <item>
-            <title>1.4.0</title>
-            <pubDate>Tue, 22 Dec 2026 17:24:00 +0800</pubDate>
+            <title>1.5.0</title>
+            <pubDate>Tue, 22 Dec 2026 23:16:15 +0800</pubDate>
             <link>https://app.robby.wang/#botion</link>
-            <sparkle:version>8</sparkle:version>
-            <sparkle:shortVersionString>1.4.0</sparkle:shortVersionString>
+            <sparkle:version>9</sparkle:version>
+            <sparkle:shortVersionString>1.5.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<p><b>botion 1.4.0</b></p>
-<ul><li>智能标题：在页面的「•••」里整理单页标题，或在「工作区 → 批量整理标题…」一次处理多页。</li>
-<li>翻译成中文：在账号空间里由 DeepSeek 翻译标题和正文，译文单独成页，和原文互相链接。</li>
-<li>在「数据与同步 → AI 模型…」选择模型和撤回授权，在「botion → 更新日志…」查看每个版本的改动。</li></ul>
+            <description><![CDATA[<p><b>botion 1.5.0 · 新建页面和输入更快</b></p>
+<ul>
+<li>按 ⌘N 就能写标题，按回车继续写正文。列表回车可以续写，空行再按一次回到普通段落。</li>
+<li>编辑时只保存改动的页面。大目录按需显示，在「所有页面」搜索时也可以继续输入。</li>
+<li>账号空间的同步中断后可以从上次保存的位置继续。</li>
+</ul>
+<p>第一次打开旧空间需要整理本机资料。旧快照会保留，旧版应用无法读取升级后的新改动。请继续使用新版。</p>
 ]]></description>
-            <enclosure url="https://github.com/robbywang25/robby-releases/releases/download/botion-v1.4.0/botion-1.4.0-macOS.zip" length="5290801" type="application/octet-stream" sparkle:edSignature="H7odDC0zOJQLnxUmXoqVOsi7ANWd3xzNQzNQIEhzcM56vJnWgme0ZGxMbiZyso3RSiDRi/lwCVj9kUoqPVJNAg=="></enclosure>
+            <enclosure url="https://github.com/robbywang25/robby-releases/releases/download/botion-v1.5.0/botion-1.5.0-macOS.zip" length="5426160" type="application/octet-stream" sparkle:edSignature="S4zT4phrn/omdgP+4RyyGfb1iWLuIVA00q2P7fiNvJq+NzlejCf/GUeEGWXFCkHFms6a8hbT4HqB/lIuPWQlBw=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: qvALPhaPNMu9/NLyrX+nfCBMkZHtcBsSsfpHsqjsihIAKXZlfThVJy/qdBtmAoV8qh8fScQrBhIqdJ1zOhpGBg==
-length: 1700
+edSignature: B6YlfiNwlhWtjaSCjOIWKErrSw/c6f8UKkcLR29tUaV5a57HU/u/BLKirFcweor6VWroxkJgPJFUgR/W5j4KCA==
+length: 1800
 -->
