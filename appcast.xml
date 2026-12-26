@@ -5,22 +5,22 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>botion</title>
         <sparkle:bundleIdentifier>wang.robby.botion</sparkle:bundleIdentifier>
         <item>
-            <title>1.7.1</title>
-            <pubDate>Sat, 26 Dec 2026 10:23:33 +0800</pubDate>
+            <title>1.7.2</title>
+            <pubDate>Sat, 26 Dec 2026 19:51:26 +0800</pubDate>
             <link>https://app.robby.wang/#botion</link>
-            <sparkle:version>12</sparkle:version>
-            <sparkle:shortVersionString>1.7.1</sparkle:shortVersionString>
+            <sparkle:version>13</sparkle:version>
+            <sparkle:shortVersionString>1.7.2</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h2>修复 X 文章翻译</h2>
+            <description><![CDATA[<h2>完善设置中的 MCP 一键复制与说明</h2>
 <ul>
-<li>表情后的加粗标题不再拆开单词。以前收藏的文章也可以直接翻译，无需重新导入。</li>
-<li>译文缺段时，自动把出错的一批拆小再试一次。只在全文翻译成功后保存，保留原文、图片链接和段落顺序。</li>
+<li>「数据与同步 → MCP 连接…」新增「Agent」接入端，支持 Claude Code 命令、Codex TOML、Antigravity / Cursor JSON 与本机 stdio 桥接四套一键复制配置，并支持临时填入独立令牌自动替换占位符（仅本次有效、不落盘）。</li>
+<li>补充 MCP 顶部总览说明、认证协议标注、5/6 项开放工具清单以及「复制接入说明」按钮，接入 ChatGPT、Gemini 与各类本机 Agent 更直观。</li>
 </ul>
 ]]></description>
-            <enclosure url="https://github.com/robbywang25/robby-releases/releases/download/botion-v1.7.1/botion-1.7.1-macOS.zip" length="5966042" type="application/octet-stream" sparkle:edSignature="c39eYliGVx59vMmvPvjio9ENLjKu/FSZI8kcF8rIdeml65BxanWghUlrMtIJJaNVxwb5NhaNWz5vXusctr/IBA=="></enclosure>
+            <enclosure url="https://github.com/robbywang25/robby-releases/releases/download/botion-v1.7.2/botion-1.7.2-macOS.zip" length="6014280" type="application/octet-stream" sparkle:edSignature="ed4VYpO8dh73WLhoAAPE6+sDr4DOlTpFUp5Z1dw3DOA/Xz3sJUSdt2+WXCKhp23+IdKV1gDgInJscDhLsq5+CA=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: Aqm7E4RteOge7Ju8il28exyiEaRT8Qvd9mRKMNV3Lc9lCMvtgkietUTjm5XU5IrGg0fWPI+Vg9d6yp+FepZIBA==
-length: 1564
+edSignature: DwBAsV5aEqjNNO9DHb6NAF670+QeZVVCS9+S+53LfwxshmhxZowQD25CXlR+YwIcj7B4M7K6zJAcqfJX1oQ2CA==
+length: 1781
 -->
