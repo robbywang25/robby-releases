@@ -5,23 +5,22 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>botion</title>
         <sparkle:bundleIdentifier>wang.robby.botion</sparkle:bundleIdentifier>
         <item>
-            <title>1.7.0</title>
-            <pubDate>Fri, 25 Dec 2026 16:50:52 +0800</pubDate>
+            <title>1.7.1</title>
+            <pubDate>Sat, 26 Dec 2026 10:23:33 +0800</pubDate>
             <link>https://app.robby.wang/#botion</link>
-            <sparkle:version>11</sparkle:version>
-            <sparkle:shortVersionString>1.7.0</sparkle:shortVersionString>
+            <sparkle:version>12</sparkle:version>
+            <sparkle:shortVersionString>1.7.1</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h2>全栈百倍检索、目录移动与输入提速</h2>
+            <description><![CDATA[<h2>修复 X 文章翻译</h2>
 <ul>
-  <li>新增无损 n-gram 倒排检索引擎与零 AST 页内查找，两万五千页全局搜索、中文问答及长文首次查找提速百倍以上。</li>
-  <li>目录单页与子树移动、移入废纸篓和恢复改为增量索引更新，无需重建整库目录；大表格排序与上下文整理改为按需加载。</li>
-  <li>连续输入时自动合并写盘脉冲，消除按键写盘尖峰卡顿；本机只读 MCP 升级为常驻进程，二次查询响应进入亚毫秒级。</li>
+<li>表情后的加粗标题不再拆开单词。以前收藏的文章也可以直接翻译，无需重新导入。</li>
+<li>译文缺段时，自动把出错的一批拆小再试一次。只在全文翻译成功后保存，保留原文、图片链接和段落顺序。</li>
 </ul>
 ]]></description>
-            <enclosure url="https://github.com/robbywang25/robby-releases/releases/download/botion-v1.7.0/botion-1.7.0-macOS.zip" length="5954692" type="application/octet-stream" sparkle:edSignature="UAUInZeYvug73cbkMt0n/Uu1Uw1IvefbveiE/vQl6OOtYyBiC6LggMQ7D6N/SPkvYcwrVUKa2MvzQ5+PoDskDw=="></enclosure>
+            <enclosure url="https://github.com/robbywang25/robby-releases/releases/download/botion-v1.7.1/botion-1.7.1-macOS.zip" length="5966042" type="application/octet-stream" sparkle:edSignature="c39eYliGVx59vMmvPvjio9ENLjKu/FSZI8kcF8rIdeml65BxanWghUlrMtIJJaNVxwb5NhaNWz5vXusctr/IBA=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: qx0owlTzzOJBDh35MR5bISlv/VkkrGxC4x74YiGvpB0a+7NqFNyqY26OW0dLZiZVSAvBjIAGh1wH+SkVIX/BDQ==
-length: 1817
+edSignature: Aqm7E4RteOge7Ju8il28exyiEaRT8Qvd9mRKMNV3Lc9lCMvtgkietUTjm5XU5IrGg0fWPI+Vg9d6yp+FepZIBA==
+length: 1564
 -->
