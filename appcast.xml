@@ -5,22 +5,22 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>botion</title>
         <sparkle:bundleIdentifier>wang.robby.botion</sparkle:bundleIdentifier>
         <item>
-            <title>1.7.2</title>
-            <pubDate>Sat, 26 Dec 2026 19:51:26 +0800</pubDate>
+            <title>1.7.3</title>
+            <pubDate>Sat, 26 Dec 2026 20:11:46 +0800</pubDate>
             <link>https://app.robby.wang/#botion</link>
-            <sparkle:version>13</sparkle:version>
-            <sparkle:shortVersionString>1.7.2</sparkle:shortVersionString>
+            <sparkle:version>14</sparkle:version>
+            <sparkle:shortVersionString>1.7.3</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h2>完善设置中的 MCP 一键复制与说明</h2>
+            <description><![CDATA[<h2>应用内更新源迁至自有站点</h2>
 <ul>
-<li>「数据与同步 → MCP 连接…」新增「Agent」接入端，支持 Claude Code 命令、Codex TOML、Antigravity / Cursor JSON 与本机 stdio 桥接四套一键复制配置，并支持临时填入独立令牌自动替换占位符（仅本次有效、不落盘）。</li>
-<li>补充 MCP 顶部总览说明、认证协议标注、5/6 项开放工具清单以及「复制接入说明」按钮，接入 ChatGPT、Gemini 与各类本机 Agent 更直观。</li>
+<li>应用内 Sparkle 更新源迁移至自有站点 <code>app.robby.wang</code>，避免 GitHub Raw 边缘节点偶发 503 或缓存延迟导致检查更新失败。</li>
+<li>继续保持 EdDSA 更新源验签、Developer ID 签名与 Apple 公证；升级至此版本后永久切至新源。</li>
 </ul>
 ]]></description>
-            <enclosure url="https://github.com/robbywang25/robby-releases/releases/download/botion-v1.7.2/botion-1.7.2-macOS.zip" length="6014280" type="application/octet-stream" sparkle:edSignature="ed4VYpO8dh73WLhoAAPE6+sDr4DOlTpFUp5Z1dw3DOA/Xz3sJUSdt2+WXCKhp23+IdKV1gDgInJscDhLsq5+CA=="></enclosure>
+            <enclosure url="https://github.com/robbywang25/robby-releases/releases/download/botion-v1.7.3/botion-1.7.3-macOS.zip" length="6014965" type="application/octet-stream" sparkle:edSignature="aCnSQiONghzJY66HxPV36oN0WXpZ9JvHd81BjHUw1AfRK8qHz7kPF6JAWD3itvCceB2LouyPM1nKHifIVCM+Ag=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: DwBAsV5aEqjNNO9DHb6NAF670+QeZVVCS9+S+53LfwxshmhxZowQD25CXlR+YwIcj7B4M7K6zJAcqfJX1oQ2CA==
-length: 1781
+edSignature: ekIPAq+r/Ch0JjPwA8AlSbrJXxy8dn74NGAA0YqsblZnj6A/QEFxGTgy/Tg+9K5SxcllbAPsucXXozu+6LRKCA==
+length: 1603
 -->
