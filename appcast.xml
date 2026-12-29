@@ -5,23 +5,24 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>botion</title>
         <sparkle:bundleIdentifier>wang.robby.botion</sparkle:bundleIdentifier>
         <item>
-            <title>1.8.1</title>
-            <pubDate>Tue, 29 Dec 2026 18:45:20 +0800</pubDate>
+            <title>1.8.2</title>
+            <pubDate>Tue, 29 Dec 2026 20:48:05 +0800</pubDate>
             <link>https://app.robby.wang/#botion</link>
-            <sparkle:version>16</sparkle:version>
-            <sparkle:shortVersionString>1.8.1</sparkle:shortVersionString>
+            <sparkle:version>17</sparkle:version>
+            <sparkle:shortVersionString>1.8.2</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h2>粘贴多行文字，保留原来的段落</h2>
+            <description><![CDATA[<h2>botion 1.8.2（17）</h2>
+<p>搜索定位更准确，Markdown 导入导出更完整。</p>
 <ul>
-<li>从 Windows 粘贴多行文字时，保留中间的空行和光标后的原文。代码块保留原来的换行。</li>
-<li>用菜单转换段落、插入链接和分隔线时，保留以斜线开头的路径。</li>
-<li>同步后再移动或复制内容块，操作的仍是原来选中的那一段。</li>
+  <li>⌘K 全局搜索支持 ↑↓ 方向键选择与回车直达，中文输入法选词时不会误触。多词搜索高亮实际命中的词，⌘F 查找不再带入 #标签。</li>
+  <li>导入 Markdown 自动识别 YAML Frontmatter 标题与标签、五类 GitHub Alert 提示块、空列表项与嵌套代码围栏，导出代码围栏自动避让反引号。</li>
+  <li>修复标题粘贴 Windows 换行（CRLF）未折叠、页面菜单重复查找图标与非当前页打开查找定位偏差的问题。</li>
 </ul>
 ]]></description>
-            <enclosure url="https://github.com/robbywang25/robby-releases/releases/download/botion-v1.8.1/botion-1.8.1-macOS.zip" length="6070560" type="application/octet-stream" sparkle:edSignature="D9/76pVyDAKzAM6qXXVifgDdxMpOfgqkxw6mBfzPhdiEezgYVdD9vnjv0wXRPzmJHegVOeqb8ey2qdhmvnujBg=="></enclosure>
+            <enclosure url="https://github.com/robbywang25/robby-releases/releases/download/botion-v1.8.2/botion-1.8.2-macOS.zip" length="6095965" type="application/octet-stream" sparkle:edSignature="0+ulnqey6rQWcO73vnEbHEk9NOxNFDTJ9ZmtXENdQlfkebyLRLgg6thSUsHx9umfl5IN8+9OM2Mjs2lQ6yL+Bg=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: EA4YvZ1HNKtcpPtIABZW9eBaWn+ZsiS1Jg8LoTy9ymXnG/fopuYtygdey8udXj/LhvJC06SdMtsETyLm1AlkDw==
-length: 1622
+edSignature: 5TQJXn1N2HICB5pHiroEIcsGp/YVT1PIwaHdl48T9Sa64q/nQ9zUZ8QsETYxsWuotge2Ao322Nw3PZo1KXMoAg==
+length: 1875
 -->
