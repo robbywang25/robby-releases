@@ -5,23 +5,23 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>botion</title>
         <sparkle:bundleIdentifier>wang.robby.botion</sparkle:bundleIdentifier>
         <item>
-            <title>1.8.0</title>
-            <pubDate>Mon, 28 Dec 2026 16:20:26 +0800</pubDate>
+            <title>1.8.1</title>
+            <pubDate>Tue, 29 Dec 2026 18:45:20 +0800</pubDate>
             <link>https://app.robby.wang/#botion</link>
-            <sparkle:version>15</sparkle:version>
-            <sparkle:shortVersionString>1.8.0</sparkle:shortVersionString>
+            <sparkle:version>16</sparkle:version>
+            <sparkle:shortVersionString>1.8.1</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h2>检查 MCP 连接和权限</h2>
+            <description><![CDATA[<h2>粘贴多行文字，保留原来的段落</h2>
 <ul>
-<li>在「数据与同步 → MCP 连接 → Agent」里检查服务版本和当前凭据可用的工具。检查不读取笔记内容。</li>
-<li>连接页标明只读或读写权限和默认云端工作空间。复制接入配置时只保留凭据占位符。</li>
-<li>修复搜索词紧邻中文标点时，标题或正文可能漏搜的问题。</li>
+<li>从 Windows 粘贴多行文字时，保留中间的空行和光标后的原文。代码块保留原来的换行。</li>
+<li>用菜单转换段落、插入链接和分隔线时，保留以斜线开头的路径。</li>
+<li>同步后再移动或复制内容块，操作的仍是原来选中的那一段。</li>
 </ul>
 ]]></description>
-            <enclosure url="https://github.com/robbywang25/robby-releases/releases/download/botion-v1.8.0/botion-1.8.0-macOS.zip" length="6054662" type="application/octet-stream" sparkle:edSignature="TMAvrLPznFF2uyrUqwQSNIJtJEGs28tW84iUrFyjYkx3KgUliJkfmquuXysd5ZuTg3aWuEPlOvkgohfywc2JAg=="></enclosure>
+            <enclosure url="https://github.com/robbywang25/robby-releases/releases/download/botion-v1.8.1/botion-1.8.1-macOS.zip" length="6070560" type="application/octet-stream" sparkle:edSignature="D9/76pVyDAKzAM6qXXVifgDdxMpOfgqkxw6mBfzPhdiEezgYVdD9vnjv0wXRPzmJHegVOeqb8ey2qdhmvnujBg=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: +FH9sdGTleoNZAa0V2w5SI+DkyOZzUxcLLy8GjUySoaRlBMkoPQdxQjaTv3DZADag4ilUcDCzawIi/jFROOQAQ==
-length: 1649
+edSignature: EA4YvZ1HNKtcpPtIABZW9eBaWn+ZsiS1Jg8LoTy9ymXnG/fopuYtygdey8udXj/LhvJC06SdMtsETyLm1AlkDw==
+length: 1622
 -->
