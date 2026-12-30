@@ -5,24 +5,23 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>botion</title>
         <sparkle:bundleIdentifier>wang.robby.botion</sparkle:bundleIdentifier>
         <item>
-            <title>1.8.2</title>
-            <pubDate>Tue, 29 Dec 2026 20:48:05 +0800</pubDate>
+            <title>1.9.0</title>
+            <pubDate>Wed, 30 Dec 2026 08:59:45 +0800</pubDate>
             <link>https://app.robby.wang/#botion</link>
-            <sparkle:version>17</sparkle:version>
-            <sparkle:shortVersionString>1.8.2</sparkle:shortVersionString>
+            <sparkle:version>18</sparkle:version>
+            <sparkle:shortVersionString>1.9.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h2>botion 1.8.2（17）</h2>
-<p>搜索定位更准确，Markdown 导入导出更完整。</p>
+            <description><![CDATA[<h2>从页面历史找回一段</h2>
 <ul>
-  <li>⌘K 全局搜索支持 ↑↓ 方向键选择与回车直达，中文输入法选词时不会误触。多词搜索高亮实际命中的词，⌘F 查找不再带入 #标签。</li>
-  <li>导入 Markdown 自动识别 YAML Frontmatter 标题与标签、五类 GitHub Alert 提示块、空列表项与嵌套代码围栏，导出代码围栏自动避让反引号。</li>
-  <li>修复标题粘贴 Windows 换行（CRLF）未折叠、页面菜单重复查找图标与非当前页打开查找定位偏差的问题。</li>
+<li>点「对照」查看有改动的段落和属性，旧稿和现稿都能读到全文。</li>
+<li>误删一段可以单独找回。文字可以还原或保留两段，待办也能还原勾选。操作后可撤销或定位到该段。</li>
+<li>连续打字会保留输入前的版本。如果另一窗口先保存，恢复前会提示重新对照。</li>
 </ul>
 ]]></description>
-            <enclosure url="https://github.com/robbywang25/robby-releases/releases/download/botion-v1.8.2/botion-1.8.2-macOS.zip" length="6095965" type="application/octet-stream" sparkle:edSignature="0+ulnqey6rQWcO73vnEbHEk9NOxNFDTJ9ZmtXENdQlfkebyLRLgg6thSUsHx9umfl5IN8+9OM2Mjs2lQ6yL+Bg=="></enclosure>
+            <enclosure url="https://github.com/robbywang25/robby-releases/releases/download/botion-v1.9.0/botion-1.9.0-macOS.zip" length="6347040" type="application/octet-stream" sparkle:edSignature="sl8+eOCd5uSaSLeuWzDDqVwhicszETEYww2DSTDkUemZOotxSQo1sdZAOqgDTIr2SnFXd1+Nt6XTELCr8HUAAw=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: 5TQJXn1N2HICB5pHiroEIcsGp/YVT1PIwaHdl48T9Sa64q/nQ9zUZ8QsETYxsWuotge2Ao322Nw3PZo1KXMoAg==
-length: 1875
+edSignature: 5Sely2TkzLLZ1zSp7yByIh8yf/v3C1CK+cy/wNLsK7wVvfqdd5GGZLRO/9yD1GPf/+MgxSbE1eODheUHnPDlDQ==
+length: 1652
 -->
