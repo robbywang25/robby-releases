@@ -5,23 +5,24 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>botion</title>
         <sparkle:bundleIdentifier>wang.robby.botion</sparkle:bundleIdentifier>
         <item>
-            <title>1.9.0</title>
-            <pubDate>Wed, 30 Dec 2026 08:59:45 +0800</pubDate>
+            <title>1.10.0</title>
+            <pubDate>Wed, 30 Dec 2026 23:54:40 +0800</pubDate>
             <link>https://app.robby.wang/#botion</link>
-            <sparkle:version>18</sparkle:version>
-            <sparkle:shortVersionString>1.9.0</sparkle:shortVersionString>
+            <sparkle:version>19</sparkle:version>
+            <sparkle:shortVersionString>1.10.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h2>从页面历史找回一段</h2>
+            <description><![CDATA[<h2>把笔记整理成思维导图</h2>
 <ul>
-<li>点「对照」查看有改动的段落和属性，旧稿和现稿都能读到全文。</li>
-<li>误删一段可以单独找回。文字可以还原或保留两段，待办也能还原勾选。操作后可撤销或定位到该段。</li>
-<li>连续打字会保留输入前的版本。如果另一窗口先保存，恢复前会提示重新对照。</li>
+<li>在「文件」里新建思维导图，也可以打开笔记，从页面正文生成一张导图。</li>
+<li>在导图与大纲间切换，拖动分支，添加备注、标签、任务、关联线、外框和概要。</li>
+<li>支持导入导出 XMind 文件和 Markdown 大纲，也能导出 PNG 或 SVG 图片。</li>
+<li>改进 Markdown 阅读和导入导出，保留表格、列表与代码。阅读归档消息时可切回原文。</li>
 </ul>
 ]]></description>
-            <enclosure url="https://github.com/robbywang25/robby-releases/releases/download/botion-v1.9.0/botion-1.9.0-macOS.zip" length="6347040" type="application/octet-stream" sparkle:edSignature="sl8+eOCd5uSaSLeuWzDDqVwhicszETEYww2DSTDkUemZOotxSQo1sdZAOqgDTIr2SnFXd1+Nt6XTELCr8HUAAw=="></enclosure>
+            <enclosure url="https://github.com/robbywang25/robby-releases/releases/download/botion-v1.10.0/botion-1.10.0-macOS.zip" length="6672746" type="application/octet-stream" sparkle:edSignature="twjPcvVraJl7zRR3ZvyErXz7iaDPxEQr8T+kuVlNYiMmjL3/gD6p2de/ubly/zR310vfrmqduf7RTqhCctG1AQ=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: 5Sely2TkzLLZ1zSp7yByIh8yf/v3C1CK+cy/wNLsK7wVvfqdd5GGZLRO/9yD1GPf/+MgxSbE1eODheUHnPDlDQ==
-length: 1652
+edSignature: L8GstbIHgilD+NJyDvAqEqlCuqAqKNTVOLIM+1ZPazWXn6XHrnFTGQTjumkzYX6Ty8gEOLYyWeqOBOQ0k/+XAQ==
+length: 1748
 -->
