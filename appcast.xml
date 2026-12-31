@@ -5,23 +5,23 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>botion</title>
         <sparkle:bundleIdentifier>wang.robby.botion</sparkle:bundleIdentifier>
         <item>
-            <title>1.11.1</title>
-            <pubDate>Thu, 31 Dec 2026 09:34:10 +0800</pubDate>
+            <title>1.12.0</title>
+            <pubDate>Thu, 31 Dec 2026 12:10:55 +0800</pubDate>
             <link>https://app.robby.wang/#botion</link>
-            <sparkle:version>21</sparkle:version>
-            <sparkle:shortVersionString>1.11.1</sparkle:shortVersionString>
+            <sparkle:version>22</sparkle:version>
+            <sparkle:shortVersionString>1.12.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h2>点开图片，看清整张导图</h2>
+            <description><![CDATA[<h2>1.12.0（22）支持多账号登录与一键切换</h2>
 <ul>
-<li>点开 Markdown 里的本机图片，查看窗口会按图片比例和可用空间展开。横向导图能铺开，竖屏截图也能完整显示。</li>
-<li>双击图片放大，滚动查看细节。再次双击就能看回整张图。</li>
-<li>在 1.11.0 的基础上，保留按内容分配的表格列宽、中文段落间距和表格内的并排预览。</li>
+<li>同一台 Mac 最多可同时登录 8 个 Flobo 账号，在左上角工作空间菜单、「数据与同步」或菜单栏「工作区 → 切换账号」中即可添加和一键切换。</li>
+<li>切号无需退出原账号，各账号的页面资料、速记草稿与待上传修改独立保存并在后台自动补传，支持 Control + Option + 1 至 8 快捷键切号。</li>
+<li>支持单独退出任意已登录账号；退出当前账号后自动切换到剩余已登录账号，未登录其他账号时返回本机工作区。</li>
 </ul>
 ]]></description>
-            <enclosure url="https://github.com/robbywang25/robby-releases/releases/download/botion-v1.11.1/botion-1.11.1-macOS.zip" length="6834278" type="application/octet-stream" sparkle:edSignature="6EvrG1fXrU5B47uk4AhufcIzLwiXSiRAV2wETitXCDUb5nJjR5QE7EwiC5TCYl2LWCvaeFEY4w3giVqp3DgqCg=="></enclosure>
+            <enclosure url="https://github.com/robbywang25/robby-releases/releases/download/botion-v1.12.0/botion-1.12.0-macOS.zip" length="6932713" type="application/octet-stream" sparkle:edSignature="npc9gexNFVIRSFYykpGuAHP5MoIQNF5Vsnv2An8sV4liW00hvzZH+Q1BkqiMhyYyvblBDW9UE5xu7kzquANyBQ=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: gkDz57T4pvQy5s24jHrYmLNEs/GWMteq27UJwAjMIO29d9ilWu6t3Ba74d2rmbIcO/jrIFSBnWXGpo5YkFDiAg==
-length: 1674
+edSignature: Ovw/+cPiGjakdwjO0zHIVQq2Yd1wCCFkYzqJypCyzzxi6agGiG2RX7nGJIj+XBNNbCdB57gdWM2chsI4iWlCBg==
+length: 1868
 -->
