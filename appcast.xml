@@ -5,23 +5,23 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>botion</title>
         <sparkle:bundleIdentifier>wang.robby.botion</sparkle:bundleIdentifier>
         <item>
-            <title>1.12.0</title>
-            <pubDate>Thu, 31 Dec 2026 12:10:55 +0800</pubDate>
+            <title>1.13.0</title>
+            <pubDate>Thu, 31 Dec 2026 17:54:33 +0800</pubDate>
             <link>https://app.robby.wang/#botion</link>
-            <sparkle:version>22</sparkle:version>
-            <sparkle:shortVersionString>1.12.0</sparkle:shortVersionString>
+            <sparkle:version>23</sparkle:version>
+            <sparkle:shortVersionString>1.13.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h2>1.12.0（22）支持多账号登录与一键切换</h2>
+            <description><![CDATA[<h2>1.13.0（23）直接生成 MCP 令牌</h2>
 <ul>
-<li>同一台 Mac 最多可同时登录 8 个 Flobo 账号，在左上角工作空间菜单、「数据与同步」或菜单栏「工作区 → 切换账号」中即可添加和一键切换。</li>
-<li>切号无需退出原账号，各账号的页面资料、速记草稿与待上传修改独立保存并在后台自动补传，支持 Control + Option + 1 至 8 快捷键切号。</li>
-<li>支持单独退出任意已登录账号；退出当前账号后自动切换到剩余已登录账号，未登录其他账号时返回本机工作区。</li>
+<li>在「数据与同步 → MCP 连接」点「新建令牌」，选择只读或读写，授权当前账号的默认云端工作空间。</li>
+<li>生成后可以复制令牌或已填好的 Claude Code、Codex 和其他客户端配置。关闭后无法再次查看密钥。</li>
+<li>可以为每枚令牌改名、换权限或撤销。改名保留连接，换权限时新令牌立即替代旧令牌。</li>
 </ul>
 ]]></description>
-            <enclosure url="https://github.com/robbywang25/robby-releases/releases/download/botion-v1.12.0/botion-1.12.0-macOS.zip" length="6932713" type="application/octet-stream" sparkle:edSignature="npc9gexNFVIRSFYykpGuAHP5MoIQNF5Vsnv2An8sV4liW00hvzZH+Q1BkqiMhyYyvblBDW9UE5xu7kzquANyBQ=="></enclosure>
+            <enclosure url="https://github.com/robbywang25/robby-releases/releases/download/botion-v1.13.0/botion-1.13.0-macOS.zip" length="7050694" type="application/octet-stream" sparkle:edSignature="C3abQyvyJhhEHh9PJiIuZdlnZaFKUwZ/efWUz23Y2j+0bM47h+5giqXJ8pf4iXEqHrKtxm3USFHD9qwTw2DIBA=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: Ovw/+cPiGjakdwjO0zHIVQq2Yd1wCCFkYzqJypCyzzxi6agGiG2RX7nGJIj+XBNNbCdB57gdWM2chsI4iWlCBg==
-length: 1868
+edSignature: ypXhu6qkd2wrgsNTv9eNXL5ZO50IPlHUDPN2VNQ8FggWiAb7UYyPDkwZX38IFycayYvxAiJr5OzrB0yqyt78CQ==
+length: 1717
 -->
