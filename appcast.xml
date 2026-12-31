@@ -5,24 +5,23 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>botion</title>
         <sparkle:bundleIdentifier>wang.robby.botion</sparkle:bundleIdentifier>
         <item>
-            <title>1.11.0</title>
-            <pubDate>Thu, 31 Dec 2026 09:20:30 +0800</pubDate>
+            <title>1.11.1</title>
+            <pubDate>Thu, 31 Dec 2026 09:34:10 +0800</pubDate>
             <link>https://app.robby.wang/#botion</link>
-            <sparkle:version>20</sparkle:version>
-            <sparkle:shortVersionString>1.11.0</sparkle:shortVersionString>
+            <sparkle:version>21</sparkle:version>
+            <sparkle:shortVersionString>1.11.1</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h2>用图片、附件和自由主题补全思路</h2>
+            <description><![CDATA[<h2>点开图片，看清整张导图</h2>
 <ul>
-<li>选中主题插入图片，拖动右下角调整大小。还可以把原始文件附在主题上，离线打开后另存。</li>
-<li>双击空白处写下独立的想法。拖回已有主题时，整条分支会一起移动。</li>
-<li>用鱼骨图分析原因，用横向或纵向时间轴安排进度。导入和导出 XMind 文件时保留可识别的布局、配色、图片和附件。</li>
-<li>阅读 Markdown 时，表格按内容分配列宽，中文段落更易读。可以选择本机图片，查看缩略图和大图。</li>
+<li>点开 Markdown 里的本机图片，查看窗口会按图片比例和可用空间展开。横向导图能铺开，竖屏截图也能完整显示。</li>
+<li>双击图片放大，滚动查看细节。再次双击就能看回整张图。</li>
+<li>在 1.11.0 的基础上，保留按内容分配的表格列宽、中文段落间距和表格内的并排预览。</li>
 </ul>
 ]]></description>
-            <enclosure url="https://github.com/robbywang25/robby-releases/releases/download/botion-v1.11.0/botion-1.11.0-macOS.zip" length="6830262" type="application/octet-stream" sparkle:edSignature="o87xmExb+Yu979tJCe3W+Um3C6TXxFFxAlQiIvsxRyVTLWuWDNDifZ2U7abmBWNfw7cmrzdqmZVdOPnJX9+sAg=="></enclosure>
+            <enclosure url="https://github.com/robbywang25/robby-releases/releases/download/botion-v1.11.1/botion-1.11.1-macOS.zip" length="6834278" type="application/octet-stream" sparkle:edSignature="6EvrG1fXrU5B47uk4AhufcIzLwiXSiRAV2wETitXCDUb5nJjR5QE7EwiC5TCYl2LWCvaeFEY4w3giVqp3DgqCg=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: TPNDBSr2YpRzn8MgrNwrO2C+5s5YNitT7FU1Pws0BDDBqM3ZejwKGmwr3bVE6YGOvj2NniiCEYX5liNqCYWXDg==
-length: 1857
+edSignature: gkDz57T4pvQy5s24jHrYmLNEs/GWMteq27UJwAjMIO29d9ilWu6t3Ba74d2rmbIcO/jrIFSBnWXGpo5YkFDiAg==
+length: 1674
 -->
