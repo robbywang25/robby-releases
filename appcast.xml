@@ -5,24 +5,24 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>botion</title>
         <sparkle:bundleIdentifier>wang.robby.botion</sparkle:bundleIdentifier>
         <item>
-            <title>1.10.0</title>
-            <pubDate>Wed, 30 Dec 2026 23:54:40 +0800</pubDate>
+            <title>1.11.0</title>
+            <pubDate>Thu, 31 Dec 2026 09:20:30 +0800</pubDate>
             <link>https://app.robby.wang/#botion</link>
-            <sparkle:version>19</sparkle:version>
-            <sparkle:shortVersionString>1.10.0</sparkle:shortVersionString>
+            <sparkle:version>20</sparkle:version>
+            <sparkle:shortVersionString>1.11.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h2>把笔记整理成思维导图</h2>
+            <description><![CDATA[<h2>用图片、附件和自由主题补全思路</h2>
 <ul>
-<li>在「文件」里新建思维导图，也可以打开笔记，从页面正文生成一张导图。</li>
-<li>在导图与大纲间切换，拖动分支，添加备注、标签、任务、关联线、外框和概要。</li>
-<li>支持导入导出 XMind 文件和 Markdown 大纲，也能导出 PNG 或 SVG 图片。</li>
-<li>改进 Markdown 阅读和导入导出，保留表格、列表与代码。阅读归档消息时可切回原文。</li>
+<li>选中主题插入图片，拖动右下角调整大小。还可以把原始文件附在主题上，离线打开后另存。</li>
+<li>双击空白处写下独立的想法。拖回已有主题时，整条分支会一起移动。</li>
+<li>用鱼骨图分析原因，用横向或纵向时间轴安排进度。导入和导出 XMind 文件时保留可识别的布局、配色、图片和附件。</li>
+<li>阅读 Markdown 时，表格按内容分配列宽，中文段落更易读。可以选择本机图片，查看缩略图和大图。</li>
 </ul>
 ]]></description>
-            <enclosure url="https://github.com/robbywang25/robby-releases/releases/download/botion-v1.10.0/botion-1.10.0-macOS.zip" length="6672746" type="application/octet-stream" sparkle:edSignature="twjPcvVraJl7zRR3ZvyErXz7iaDPxEQr8T+kuVlNYiMmjL3/gD6p2de/ubly/zR310vfrmqduf7RTqhCctG1AQ=="></enclosure>
+            <enclosure url="https://github.com/robbywang25/robby-releases/releases/download/botion-v1.11.0/botion-1.11.0-macOS.zip" length="6830262" type="application/octet-stream" sparkle:edSignature="o87xmExb+Yu979tJCe3W+Um3C6TXxFFxAlQiIvsxRyVTLWuWDNDifZ2U7abmBWNfw7cmrzdqmZVdOPnJX9+sAg=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: L8GstbIHgilD+NJyDvAqEqlCuqAqKNTVOLIM+1ZPazWXn6XHrnFTGQTjumkzYX6Ty8gEOLYyWeqOBOQ0k/+XAQ==
-length: 1748
+edSignature: TPNDBSr2YpRzn8MgrNwrO2C+5s5YNitT7FU1Pws0BDDBqM3ZejwKGmwr3bVE6YGOvj2NniiCEYX5liNqCYWXDg==
+length: 1857
 -->
