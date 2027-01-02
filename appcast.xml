@@ -5,23 +5,23 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>botion</title>
         <sparkle:bundleIdentifier>wang.robby.botion</sparkle:bundleIdentifier>
         <item>
-            <title>1.13.0</title>
-            <pubDate>Thu, 31 Dec 2026 17:54:33 +0800</pubDate>
+            <title>1.14.0</title>
+            <pubDate>Sat, 02 Jan 2027 11:39:41 +0800</pubDate>
             <link>https://app.robby.wang/#botion</link>
-            <sparkle:version>23</sparkle:version>
-            <sparkle:shortVersionString>1.13.0</sparkle:shortVersionString>
+            <sparkle:version>25</sparkle:version>
+            <sparkle:shortVersionString>1.14.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h2>1.13.0（23）直接生成 MCP 令牌</h2>
+            <description><![CDATA[<h2>1.14.0（25）菜单栏常驻、隐藏程序坞图标与全局快捷键</h2>
 <ul>
-<li>在「数据与同步 → MCP 连接」点「新建令牌」，选择只读或读写，授权当前账号的默认云端工作空间。</li>
-<li>生成后可以复制令牌或已填好的 Claude Code、Codex 和其他客户端配置。关闭后无法再次查看密钥。</li>
-<li>可以为每枚令牌改名、换权限或撤销。改名保留连接，换权限时新令牌立即替代旧令牌。</li>
+<li>新增全局窗口显隐快捷键（默认 ⌥⇧ B），在任意应用中一键呼出或隐藏 botion；可在「数据与同步 → 桌面与快捷键」自定义组合键或恢复默认。</li>
+<li>顶部菜单栏常驻 botion 单色图标，可直接显示／隐藏窗口、打开速记与搜索、进入数据与同步或检查更新，关闭主窗口后仍在后台随时待命。</li>
+<li>支持「隐藏程序坞图标」，即时切换且不中断当前焦点，下次启动自动以无程序坞闪烁的常驻模式运行。</li>
 </ul>
 ]]></description>
-            <enclosure url="https://github.com/robbywang25/robby-releases/releases/download/botion-v1.13.0/botion-1.13.0-macOS.zip" length="7050694" type="application/octet-stream" sparkle:edSignature="C3abQyvyJhhEHh9PJiIuZdlnZaFKUwZ/efWUz23Y2j+0bM47h+5giqXJ8pf4iXEqHrKtxm3USFHD9qwTw2DIBA=="></enclosure>
+            <enclosure url="https://github.com/robbywang25/robby-releases/releases/download/botion-v1.14.0/botion-1.14.0-macOS.zip" length="7134948" type="application/octet-stream" sparkle:edSignature="ggVPE4gt+cZLquxq1Vq8F/ma+8Yn7sSrq3MQyazSahhp1xJkVYCSVZylqftq9OOMI3tMGIC//513G5BaUFxwCQ=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: ypXhu6qkd2wrgsNTv9eNXL5ZO50IPlHUDPN2VNQ8FggWiAb7UYyPDkwZX38IFycayYvxAiJr5OzrB0yqyt78CQ==
-length: 1717
+edSignature: DDIcXl5bZIEgR/hGPZy3ACpXqxy+Ts2YkIoPkxe+qTzR//GKoVPzyReqqy0p4uzHGK1GGcdAshfRSy4vMsSvBA==
+length: 1888
 -->
